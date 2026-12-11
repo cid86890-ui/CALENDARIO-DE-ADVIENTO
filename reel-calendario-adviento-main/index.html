@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAD4E3">
+  <meta name="description" content="12 pequeñas sorpresas para MIRANDA. Con mucho afecto, Diego. Diciembre 2026.">
+  <title>MIRANDA´S</title>
+  <link rel="icon" type="image/svg+xml" href="assets/illustrations/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="gifts.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <a class="skip-link" href="#calendar-heading">Ir al calendario</a>
+  <div class="site-frame">
+    <header class="topbar">
+      <a class="wordmark" href="#" id="home-link" aria-label="Volver a la puerta de bienvenida"><svg aria-hidden="true"><use href="assets/illustrations/motifs.svg#bow"/></svg><span>HECHO CON AFECTO</span></a>
+      <span class="edition">DECEMBER · 2026</span>
+      <button class="sound-button" id="sound-toggle" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="assets/illustrations/motifs.svg#sound"/></svg><span>Sonido apagado</span></button>
+    </header>
+    <main>
+      <section class="welcome" id="welcome" aria-labelledby="welcome-heading">
+        <div class="welcome-copy">
+          <p class="eyebrow">FOR MIRANDA´S</p>
+          <h1 id="welcome-heading">MERRY CHRISTMAS<br><em>FOR YOU</em></h1>
+          <div class="little-divider" aria-hidden="true"><span></span>✧<span></span></div>
+          <p class="welcome-message">𝒫𝓇ℯ𝓅𝒶𝓇é 12 𝓅ℯ𝓆𝓊ℯñ𝒶𝓈 𝓈ℴ𝓇𝓅𝓇ℯ𝓈𝒶𝓈 𝓅𝒶𝓇𝒶 𝒽𝒶𝒸ℯ𝓇 ℯ𝓈𝓉ℯ 𝒹𝒾𝒸𝒾ℯ𝓂𝒷𝓇ℯ 𝓊𝓃 𝓅ℴ𝓆𝓊𝒾𝓉ℴ 𝓂á𝓈 ℯ𝓈𝓅ℯ𝒸𝒾𝒶𝓁.</p>
+          <p class="handwritten signature">Con afecto, Diego</p>
+          <button class="primary-button" id="enter-button" type="button">Abrir mi calendario <span aria-hidden="true">✧</span></button>
+          <p class="small-note">Un día a la vez. Una sorpresa para ti.</p>
+        </div>
+        <div class="entrance-scene">
+          <div class="scene-caption">BIENVENIDA A TU PEQUEÑA VILLA DE NAVIDAD</div>
+          <img class="welcome-village village-left" src="assets/illustrations/village.svg" alt="" aria-hidden="true">
+          <img class="welcome-village village-right" src="assets/illustrations/village-right.svg" alt="" aria-hidden="true">
+          <svg class="scene-star star-one" aria-hidden="true"><use href="assets/illustrations/motifs.svg#star"/></svg>
+          <svg class="scene-star star-two" aria-hidden="true"><use href="assets/illustrations/motifs.svg#snowflake"/></svg>
+          <div class="door-sign handwritten">MIRANDA´S</div>
+          <div class="door-frame" id="door-frame">
+            <div class="door-light" aria-hidden="true"></div>
+            <button class="door" id="door" type="button" aria-label="Abrir la puerta al calendario de Miranda">
+              <span class="door-inner-border"></span>
+              <img class="wreath" src="assets/illustrations/wreath.svg" alt="">
+              <span class="door-panel panel-top"></span><span class="door-panel panel-bottom"></span>
+              <span class="door-knob"></span><span class="door-mail">CARTAS PARA TI</span>
+            </button>
+            <div class="door-sparkles" aria-hidden="true"><i>✧</i><i>✦</i><i>✧</i><i>✦</i><i>✧</i></div>
+          </div>
+          <div class="door-steps" aria-hidden="true"></div>
+          <svg class="entrance-tree" aria-hidden="true"><use href="assets/illustrations/motifs.svg#tree"/></svg>
+          <svg class="entrance-gift" aria-hidden="true"><use href="assets/illustrations/motifs.svg#gift"/></svg>
+          <span class="scene-footnote handwritten">La magia empieza contigo.</span>
+        </div>
+      </section>
+      <section class="calendar-page" id="calendar-page" aria-labelledby="calendar-heading" hidden>
+        <header class="calendar-intro">
+          <p class="eyebrow">ADVENT CALENDAR</p>
+          <h1 id="calendar-heading" tabindex="-1">MIRANDA'S<span class="title-star" aria-hidden="true">✧</span></h1>
+          <p class="love-caption handwritten"></p>
+          <p class="calendar-description">12 días, 12 sorpresas.</p>
+        </header>
+        <div class="calendar-surround">
+          <img class="side-village side-left" src="assets/illustrations/village.svg" alt="" aria-hidden="true">
+          <img class="side-village side-right" src="assets/illustrations/village-right.svg" alt="" aria-hidden="true">
+          <div class="advent-box">
+            <div class="box-label"><span>PEQUEÑAS SORPRESAS, CON MUCHO CARIÑO</span><svg aria-hidden="true"><use href="assets/illustrations/motifs.svg#bow"/></svg><span>EDICIÓN ÚNICA · PARA TI</span></div>
+            <div class="calendar-grid" id="calendar-grid" aria-label="12 compartimentos de diciembre"></div>
+            <div class="box-bottom"><span>Abre una ventanita. Guarda un recuerdo.</span><span aria-hidden="true">♡</span></div>
+          </div>
+        </div>
+        <div class="calendar-details">
+          <div class="progress-wrap"><p id="progress-text" aria-live="polite">0 de 12 sorpresas abiertas</p><div class="progress-track" role="progressbar" aria-label="Sorpresas abiertas" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="progress"><span></span></div></div>
+          <div class="countdown-wrap"><span class="countdown-label" id="countdown-label">La próxima sorpresa llega en</span><p id="countdown" role="timer">—</p></div>
+        </div>
+        <p class="romantic-note handwritten" id="romantic-note">Mi parte favorita de la Navidad es crear recuerdos contigo.</p>
+        <button class="text-button" id="final-button" hidden>Volver a leer mi carta de Navidad</button>
+      </section>
+      <noscript><p class="noscript"> activa JavaScript para abrir tu calendario y descubrir las sorpresas.</p></noscript>
+    </main>
+    <footer class="footer"><span>Con cariño, Diego<span aria-hidden="true">♡</span></span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="gift-dialog" class="postcard" aria-labelledby="gift-title">
+    <button class="close-dialog" type="button" aria-label="Cerrar postal">×</button>
+    <div class="postcard-top"><span id="gift-day">DICIEMBRE 2026</span><svg aria-hidden="true"><use href="assets/illustrations/motifs.svg#bow"/></svg><span>PARA TI</span></div>
+    <div id="gift-visual" class="gift-visual"></div>
+    <p class="eyebrow" id="gift-kicker">UNA PEQUEÑA SORPRESA PARA TI</p>
+    <h2 id="gift-title"></h2>
+    <p id="gift-message"></p>
+    <a id="gift-link" class="gift-link" target="_blank" rel="noopener noreferrer" hidden>Ver esta sorpresa</a>
+    <p class="handwritten postcard-signature"></p>
+    <button class="primary-button" id="close-gift" type="button">Volver al calendario <span aria-hidden="true">♡</span></button>
+  </dialog>
+  <dialog id="final-dialog" class="postcard final-postcard" aria-labelledby="final-title">
+    <button class="close-dialog" type="button" aria-label="Cerrar carta">×</button>
+    <svg class="final-bow" aria-hidden="true"><use href="assets/illustrations/motifs.svg#bow"/></svg>
+    <p class="eyebrow">12 SORPRESAS. INFINITAS RAZONES.</p>
+    <h2 id="final-title"></h2><p id="final-message"></p><p class="handwritten" id="final-signature"></p>
+    <button class="primary-button" id="close-final" type="button">Guardar este recuerdo <span aria-hidden="true">♡</span></button>
+  </dialog>
+</body>
+</html>
